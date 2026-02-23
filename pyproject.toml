@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yt2mp3-cli"
+version = "0.1.0"
+description = "Simple CLI to extract MP3 audio from a YouTube URL"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "yt-dlp>=2025.1.26",
+  "tomli>=2.0.1; python_version < '3.11'"
+]
+
+[project.scripts]
+yt2mp3 = "yt2mp3_cli.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

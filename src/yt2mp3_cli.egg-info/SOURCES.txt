@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/yt2mp3_cli/__init__.py
+src/yt2mp3_cli/cli.py
+src/yt2mp3_cli.egg-info/PKG-INFO
+src/yt2mp3_cli.egg-info/SOURCES.txt
+src/yt2mp3_cli.egg-info/dependency_links.txt
+src/yt2mp3_cli.egg-info/entry_points.txt
+src/yt2mp3_cli.egg-info/requires.txt
+src/yt2mp3_cli.egg-info/top_level.txt
